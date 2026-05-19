@@ -1,0 +1,28 @@
+[
+    {
+        "id": 1,
+        "tracking_code": "ND202605192494",
+        "tracking_link": "",
+        "items": [
+            {
+                "id": 1,
+                "name": "test",
+                "price": 85,
+                "quantity": 1,
+                "image": "uploads\/1779204800_df6c7ee10accd09c.webp",
+                "color": null,
+                "size": null
+            }
+        ],
+        "customer": {
+            "name": "CROX pm",
+            "phone": "0505 505 505 55 55",
+            "email": "admin@hepsiburada.lol",
+            "address": "Peek\nO",
+            "note": ""
+        },
+        "total": 85,
+        "status": "Beklemede",
+        "date": "2026-05-19 18:42:47"
+    }
+]

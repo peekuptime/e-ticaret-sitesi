@@ -1,0 +1,14 @@
+[
+    {
+        "name": "test",
+        "price": 85,
+        "description": "52",
+        "category_id": 2,
+        "image": "uploads\/1779204800_df6c7ee10accd09c.webp",
+        "has_colors": true,
+        "has_sizes": false,
+        "colors": [],
+        "sizes": [],
+        "id": 1
+    }
+]

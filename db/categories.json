@@ -1,0 +1,18 @@
+[
+    {
+        "id": 1,
+        "name": "test",
+        "slug": "test",
+        "description": "",
+        "image": "",
+        "sort_order": 0
+    },
+    {
+        "id": 2,
+        "name": "cüzdan",
+        "slug": "cüzdan",
+        "description": "",
+        "image": "uploads\/1779204551_cd8a73ff522087d4.png",
+        "sort_order": 0
+    }
+]
