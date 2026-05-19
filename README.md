@@ -21,11 +21,56 @@ Bu proje, deri cüzdan ve lüks aksesuarlar satan "NovaDeri" markası için uçt
 - **Sipariş Takibi:** Gelen siparişlerin durumunu (Beklemede, Onaylandı vb.), müşteri bilgilerini ve tutarları yönetme.
 - **Dinamik Site Ayarları:** Site başlığı, WhatsApp numarası, para birimi ve ana sayfa (Hero) görsellerini kodlara dokunmadan panel üzerinden değiştirme.
 
+---
+
+## 📸 Ekran Görüntüleri
+
+### Müşteri Arayüzü
+*(Ana sayfa, ürün detayları ve sepet süreçleri)*
+<details>
+  <summary>Görselleri Göster / Gizle</summary>
+  
+  **Ana Sayfa**
+  ![Ana Sayfa](images/anasayfa.jpg)
+  
+  **Koleksiyon ve Filtreleme**
+  ![Ürünler](images/urunler.png)
+  
+  **Ürün Detay**
+  ![Ürün Detayı](images/urun-detay.jpg)
+  
+  **Sepet ve Ödeme Adımı**
+  ![Sepetim](images/sepet.png)
+  ![Siparişi Tamamla](images/odeme.png)
+</details>
+
+### Yönetici Paneli (Admin Dashboard)
+*(Sitenin tüm içeriğinin ve ayarlarının yönetildiği kontrol merkezi)*
+<details>
+  <summary>Görselleri Göster / Gizle</summary>
+  
+  **Genel Bakış (Dashboard)**
+  ![Dashboard](images/admin-dashboard.png)
+  
+  **Kategori Yönetimi**
+  ![Kategoriler](images/admin-kategoriler.png)
+  
+  **Ürün Yönetimi**
+  ![Ürünler](images/admin-urunler.png)
+  
+  **Sipariş Takibi**
+  ![Siparişler](images/admin-siparisler.png)
+  
+  **Site Ayarları**
+  ![Ayarlar](images/admin-ayarlar.png)
+</details>
+
+---
 
 ## 🛠️ Kullanılan Teknolojiler
 * **Frontend:** HTML5, CSS3, JavaScript
-* **Backend:** *PHP
-* **Veritabanı:** *JSON*
+* **Backend:** *PHP*
+* **Veritabanı:** *Json*
 * **Tasarım Dili:** Özel Koyu Tema (Custom Dark UI)
 
 ## 🤝 İletişim & Geliştirici
